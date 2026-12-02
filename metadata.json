@@ -1,0 +1,8 @@
+{
+  "name": "Veda Atelier",
+  "description": "Luxury modern furniture showroom with interactive catalog, shopping cart, WhatsApp order integration, and PostgreSQL-backed admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
